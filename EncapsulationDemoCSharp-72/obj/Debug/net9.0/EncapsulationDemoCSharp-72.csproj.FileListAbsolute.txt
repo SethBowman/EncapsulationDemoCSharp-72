@@ -1,0 +1,14 @@
+C:\Users\sethb\OneDrive\Desktop\repos\EncapsulationDemoCSharp-72\EncapsulationDemoCSharp-72\bin\Debug\net9.0\EncapsulationDemoCSharp-72.exe
+C:\Users\sethb\OneDrive\Desktop\repos\EncapsulationDemoCSharp-72\EncapsulationDemoCSharp-72\bin\Debug\net9.0\EncapsulationDemoCSharp-72.deps.json
+C:\Users\sethb\OneDrive\Desktop\repos\EncapsulationDemoCSharp-72\EncapsulationDemoCSharp-72\bin\Debug\net9.0\EncapsulationDemoCSharp-72.runtimeconfig.json
+C:\Users\sethb\OneDrive\Desktop\repos\EncapsulationDemoCSharp-72\EncapsulationDemoCSharp-72\bin\Debug\net9.0\EncapsulationDemoCSharp-72.dll
+C:\Users\sethb\OneDrive\Desktop\repos\EncapsulationDemoCSharp-72\EncapsulationDemoCSharp-72\bin\Debug\net9.0\EncapsulationDemoCSharp-72.pdb
+C:\Users\sethb\OneDrive\Desktop\repos\EncapsulationDemoCSharp-72\EncapsulationDemoCSharp-72\obj\Debug\net9.0\EncapsulationDemoCSharp-72.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\sethb\OneDrive\Desktop\repos\EncapsulationDemoCSharp-72\EncapsulationDemoCSharp-72\obj\Debug\net9.0\EncapsulationDemoCSharp-72.AssemblyInfoInputs.cache
+C:\Users\sethb\OneDrive\Desktop\repos\EncapsulationDemoCSharp-72\EncapsulationDemoCSharp-72\obj\Debug\net9.0\EncapsulationDemoCSharp-72.AssemblyInfo.cs
+C:\Users\sethb\OneDrive\Desktop\repos\EncapsulationDemoCSharp-72\EncapsulationDemoCSharp-72\obj\Debug\net9.0\EncapsulationDemoCSharp-72.csproj.CoreCompileInputs.cache
+C:\Users\sethb\OneDrive\Desktop\repos\EncapsulationDemoCSharp-72\EncapsulationDemoCSharp-72\obj\Debug\net9.0\EncapsulationDemoCSharp-72.dll
+C:\Users\sethb\OneDrive\Desktop\repos\EncapsulationDemoCSharp-72\EncapsulationDemoCSharp-72\obj\Debug\net9.0\refint\EncapsulationDemoCSharp-72.dll
+C:\Users\sethb\OneDrive\Desktop\repos\EncapsulationDemoCSharp-72\EncapsulationDemoCSharp-72\obj\Debug\net9.0\EncapsulationDemoCSharp-72.pdb
+C:\Users\sethb\OneDrive\Desktop\repos\EncapsulationDemoCSharp-72\EncapsulationDemoCSharp-72\obj\Debug\net9.0\EncapsulationDemoCSharp-72.genruntimeconfig.cache
+C:\Users\sethb\OneDrive\Desktop\repos\EncapsulationDemoCSharp-72\EncapsulationDemoCSharp-72\obj\Debug\net9.0\ref\EncapsulationDemoCSharp-72.dll
